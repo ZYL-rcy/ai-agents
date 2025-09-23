@@ -3,7 +3,7 @@
     <a-row :wrap="false">
       <a-col flex="200px">
         <div class="title-bar">
-          <img class="logo" src="../assets/logo.png" alt="logo" />
+          <img class="logo" src="../assets/logo.jpg" alt="logo" />
           <div class="title">三叉戟用户中心</div>
         </div>
       </a-col>
